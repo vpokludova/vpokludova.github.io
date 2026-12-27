@@ -1,22 +1,14 @@
 {
   "files": {
-    "main.css": "/static/css/main.cd6077e7.css",
-    "main.js": "/static/js/main.7816d341.js",
-    "static/js/453.f4fbaa6d.chunk.js": "/static/js/453.f4fbaa6d.chunk.js",
+    "main.css": "/static/css/main.e84bd98b.css",
+    "main.js": "/static/js/main.8ed7243d.js",
     "static/media/path_animation.gif": "/static/media/path_animation.76ce416a5cb8b6a20386.gif",
-    "static/media/mushrooms1.jpg": "/static/media/mushrooms1.045b99a77ff9b3c26636.jpg",
-    "static/media/profile-picture.jpg": "/static/media/profile-picture.3f852e3fe954f5efb999.jpg",
-    "static/media/mushrooms2.jpg": "/static/media/mushrooms2.ea16458cba27ca74760a.jpg",
-    "static/media/mff-picture.jpg": "/static/media/mff-picture.bdc54d75b4b736b3a8d9.jpg",
-    "static/media/logo.jpg": "/static/media/logo.71afa79dc726213c3c8a.jpg",
-    "static/media/jetbrainsLogo.svg": "/static/media/jetbrainsLogo.857ae61aea6eb7a9c846f6b55c60bc26.svg",
     "index.html": "/index.html",
-    "main.cd6077e7.css.map": "/static/css/main.cd6077e7.css.map",
-    "main.7816d341.js.map": "/static/js/main.7816d341.js.map",
-    "453.f4fbaa6d.chunk.js.map": "/static/js/453.f4fbaa6d.chunk.js.map"
+    "main.e84bd98b.css.map": "/static/css/main.e84bd98b.css.map",
+    "main.8ed7243d.js.map": "/static/js/main.8ed7243d.js.map"
   },
   "entrypoints": [
-    "static/css/main.cd6077e7.css",
-    "static/js/main.7816d341.js"
+    "static/css/main.e84bd98b.css",
+    "static/js/main.8ed7243d.js"
   ]
 }
